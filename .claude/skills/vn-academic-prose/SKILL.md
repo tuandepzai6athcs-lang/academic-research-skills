@@ -13,7 +13,7 @@ Skill này quy định **cách viết** của nội dung. Phần nghiên cứu (
 - Gộp các ý liên quan thành một câu dài bằng các cấu trúc: "Nếu như ... thì ...", "Mặc dù ..., ...", "Trong khi ..., ...", "Không chỉ ..., mà còn ...", "..., khiến ...", "..., kéo theo ...", "..., cho thấy ...", "Chỉ đến khi ..., ... mới ...", "Song song với ..., ...", "Bên cạnh ..., ...".
 - Từ nối nên dùng: tuy nhiên, bên cạnh đó, do đó, mặc dù, hơn nữa, ngoài ra, trong khi đó, đồng thời, từ đó, qua đó, như vậy, có thể thấy.
 - Không viết câu dẫn rỗng, câu "báo trước" không mang thông tin, ví dụ: "Diễn biến cụ thể được trình bày như sau.", "Dưới đây là các tác động.", "Cụ thể như sau." Câu đầu đoạn phải mang nội dung thật.
-- Không để nhãn đứng riêng thành câu, ví dụ "Giai đoạn bùng phát (3/2026)." Phải lồng nhãn vào câu mở đoạn: "Trong giai đoạn bùng phát (3/2026), ..." hoặc "Bước sang giai đoạn ..., ...".
+- Không để nhãn đứng riêng thành câu, ví dụ "Giai đoạn bùng phát (3/2026)." Phải lồng nhãn vào câu mở đoạn: "Giai đoạn bùng phát diễn ra từ cuối tháng 2 đến đầu tháng 4/2026, mở đầu bằng ..." hoặc "Bước sang giai đoạn ... từ tháng 4 đến tháng 6/2026, ...".
 - Danh sách sự kiện, số liệu (các vụ việc, mốc thời gian) viết thành câu văn liệt kê: "điển hình như ..., tiếp đó là ..., ... và ...", không tách thành gạch đầu dòng, trừ khi người dùng yêu cầu.
 - Tránh câu kéo dài vô tận: một câu thường từ 30 đến 70 chữ. Nếu dài hơn, tách tại chỗ có thể nối bằng từ chuyển tiếp ở đầu câu sau.
 
@@ -27,7 +27,9 @@ Skill này quy định **cách viết** của nội dung. Phần nghiên cứu (
 ## 3. Văn phong và số liệu
 
 - Giọng trang trọng, khách quan; không dùng "tôi", "chúng tôi nghĩ".
-- Số liệu kèm nguồn và thời điểm trong ngoặc: (Al Jazeera, 2026), (Vietstock, 3/2026).
+- Dẫn nguồn ngay trong câu văn, không đặt cụm (Nguồn, năm) ở cuối câu. Viết "Theo Al Jazeera (2026), ...", "theo số liệu của Ngân hàng Thế giới, ...", "theo phản ánh của doanh nghiệp được Vietstock (2026) ghi nhận, ...". Kiểu "Theo X (năm)" vẫn đúng chuẩn Harvard dạng tường thuật.
+- Không ghi mốc thời gian trong ngoặc như "giai đoạn bùng phát (cuối tháng 2 - đầu tháng 4/2026)". Diễn giải bằng lời: "giai đoạn bùng phát, kéo dài từ cuối tháng 2 đến đầu tháng 4/2026", "từ ngày ... đến ngày ...", "trong khoảng thời gian từ ... đến ...".
+- Hạn chế ngoặc đơn nói chung: chỉ giữ ngoặc cho tên viết tắt lần đầu xuất hiện, ví dụ "Hiệp hội Chế biến và Xuất khẩu thủy sản Việt Nam (VASEP)". Các chú thích khác đưa vào câu: "Cục Xuất nhập khẩu thuộc Bộ Công Thương", "hạt nhựa PE, PP".
 - Quy ước số Việt Nam: dấu chấm ngăn hàng nghìn, dấu phẩy thập phân (1.500 USD, 14,6 triệu thùng/ngày, 16,4%).
 - Khoảng số dùng gạch nối: 100-140, 2.000-4.000 USD.
 - Số liệu chưa kiểm chứng hoặc mâu thuẫn giữa các nguồn thì ghi theo khoảng hoặc không dùng; báo cho người dùng ở phần ghi chú bên ngoài văn bản, không chèn vào bài.
@@ -48,6 +50,8 @@ Skill này quy định **cách viết** của nội dung. Phần nghiên cứu (
 - [ ] Đoạn mở có tổng quan số giai đoạn/nhóm; các đoạn sau có cụm chuyển tiếp.
 - [ ] Trong khối copy không có #, **, • ; liệt kê chỉ bằng "-".
 - [ ] Số liệu có nguồn, đúng quy ước số Việt Nam.
+- [ ] Không còn cụm (Nguồn, năm) ở cuối câu; nguồn được dẫn trong câu bằng "Theo ...".
+- [ ] Không còn mốc thời gian nằm trong ngoặc; ngoặc chỉ dùng cho tên viết tắt.
 
 ## Ví dụ
 
@@ -62,5 +66,5 @@ Giai đoạn ngừng bắn (tháng 4 - tháng 6/2026). Hai bên ngừng bắn t�
 Đạt:
 
 ```text
-Bước sang giai đoạn ngừng bắn và phong tỏa (tháng 4 - tháng 6/2026), mặc dù hai bên đạt được thỏa thuận ngừng bắn từ ngày 07/4/2026, tình hình lưu thông qua eo biển gần như không được cải thiện, một phần do Mỹ áp đặt lệnh phong tỏa các cảng của Iran, khiến môi trường an ninh hàng hải tiếp tục bất ổn. Chỉ đến khi một thỏa thuận tạm thời được ký kết vào ngày 17/6/2026, số lượt tàu qua eo biển mới tăng lên khoảng 18-20 lượt mỗi ngày, tuy nhiên mức này vẫn chỉ tương đương khoảng 1/5 so với thời điểm trước khủng hoảng.
+Bước sang giai đoạn ngừng bắn và phong tỏa, kéo dài từ tháng 4 đến tháng 6/2026, mặc dù hai bên đạt được thỏa thuận ngừng bắn từ ngày 07/4/2026, tình hình lưu thông qua eo biển gần như không được cải thiện, một phần do Mỹ áp đặt lệnh phong tỏa các cảng của Iran, khiến môi trường an ninh hàng hải tiếp tục bất ổn. Chỉ đến khi một thỏa thuận tạm thời được ký kết vào ngày 17/6/2026, số lượt tàu qua eo biển mới tăng lên khoảng 18-20 lượt mỗi ngày, tuy nhiên mức này vẫn chỉ tương đương khoảng 1/5 so với thời điểm trước khủng hoảng.
 ```
